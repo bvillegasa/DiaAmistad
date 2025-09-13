@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regalo para Mar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-form">
+            <h2>Bienvenida</h2>
+            <form id="loginForm">
+                <label for="username">Usuario <span class="hint" id="hintUser">(Ya lo debes saber)</span></label><br>
+                <input type="text" id="username" name="username" required onfocus="showHint('user')" onblur="hideHint()"> <br>
+                <label for="password">Contraseña <span class="hint" id="hintPass">(Recuerdas?)</span></label><br>
+                <input type="password" id="password" name="password" required onfocus="showHint('pass')" onblur="hideHint()"><br>
+                <button type="submit">Ingresar</button>
+                <div id="loginHints" class="hints"></div>
+            </form>
+            <div id="loginError" class="error"></div>
+        </div>
+        <div class="login-image">
+            <img src="recursos/imgLogin.jpg" alt="" />
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

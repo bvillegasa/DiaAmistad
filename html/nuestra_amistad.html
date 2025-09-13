@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra amistad</title>
+    <link rel="stylesheet" href="../css/amistad.css">
+</head>
+<body>
+    <audio id="bgMusic" src="../recursos/fondoMusical.mp3" autoplay loop></audio>
+    <nav class="navbar">
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="#" class="active">Nuestra amistad</a></li>
+        </ul>
+        <button id="logoutBtn">Salir</button>
+    </nav>
+    <div class="amistad-content">
+        <h2>Nuestra amistad</h2>
+        <div class="frases">
+            <p>"La amistad es el mejor regalo que la vida nos da."</p>
+            <p>"Gracias por estar siempre, por tu apoyo y por tu alegría, por estar para mí en buenas y malas."</p>
+            <p>"Juntos hemos vivido momentos inolvidables, desde el inicio de esta travesía a un país nuevo."</p>
+        </div>
+        <div class="galeria">
+            <img src="../recursos/recuerdo1.jpg" alt="Recuerdo 1" data-desc="Nuestra inducción, primer día en la universidad.">
+            <img src="../recursos/recuerdo2.jpg" alt="Recuerdo 2" data-desc="Un rato de relax, en el VIVA.">
+            <img src="../recursos/recuerdo3.jpg" alt="Recuerdo 3" data-desc="Cuando nos vimos por primera vez.">
+        </div>
+        <div id="fotoDesc" class="foto-desc"></div>
+        
+            <video id="videoAmistad" width="360" controls>
+                <source src="../recursos/video.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+
+        <button id="btnWhatsapp" class="btn-whatsapp">Ver mensaje especial</button>
+        <div id="mensajeWhatsapp" class="mensaje-whatsapp">
+            <div class="whatsapp-bubble">
+                <span class="whatsapp-text">¡Hola hermana! Solo quería recordarte lo importante que eres para mí. Gracias por tu amistad, tu apoyo, consejos y por todos los momentos que hemos compartido, así no tengamos tantas fotos juntos, pero en la mente y el corazón los recuerdos permanecen. Gracias por ser mi compañera de viaje y una de mis hermanas mayores. Te conozco poco; sin embargo, creo y afirmo que eres una excelente persona; personas como tú quiero en mi vida. No pasamos tanto tiempo juntos por obvias razones, pero recuerda que en mí siempre encontrarás a un confidente, alguien que te pueda escuchar y ayudar si está en mis posibilidades. <br>
+            No siempre te lo digo, pero te quiero mucho 💚</span>
+            </div>
+        </div>
+    </div>
+    <script src="../js/amistad.js"></script>
+</body>
+</html>

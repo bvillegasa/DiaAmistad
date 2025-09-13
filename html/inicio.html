@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Día de la Amistad</title>
+    <link rel="stylesheet" href="../css/inicio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="inicio-bg">
+        <nav class="navbar">
+            <ul>
+                <li><a href="#" class="active" id="navInicio">Inicio</a></li>
+                <li><a href="nuestra_amistad.html" id="navAmistad">Nuestra amistad</a></li>
+            </ul>
+            <button id="logoutBtn">Salir</button>
+        </nav>
+        <div class="inicio-content">
+            <div class="mensaje-amistad" id="mensajeAmistad">
+                <h1>¡Feliz día de la amistad, hermana!</h1>
+                 <canvas id="florCanvas" width="180" height="180" style="display:block;margin:40px auto 0 auto;"></canvas>
+                <p>Estoy muy feliz de compartir este día contigo. Eres una persona muy especial en mi vida y quiero que sepas cuánto valoro nuestra amistad.</p>
+            </div>
+        </div>
+       
+    </div>
+    <script src="../js/inicio.js"></script>
+    <script src="../js/flor.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const mensaje = document.getElementById('mensajeAmistad');
+        setTimeout(() => {
+            mensaje.classList.add('visible');
+        }, 300);
+    });
+    </script>
+</body>
+</html>
